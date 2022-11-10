@@ -1,49 +1,9 @@
-Bem vindo ao UProtocol wiki!
+# UProtocol
 
-# Introdução (O que o sistema faz)
+Ferramenta que faz o gerenciamento dos atendimentos e protocolos do setor de suporte ou SAC de uma organização, acessível para pequenas e médias empresas, um sistema simples e prático.
 
-# Login
+Desenvolvido para Trabalho de Conclusão de Curso (TCC) do curso de Engenharia de Software;
 
-## Cadastrar
+## Confira:
 
-## Entrar com o google
-
-## Recuperar senha
-
-# Perfil
-
-# Empresa
-
-## Cadastrar empresa
-
-## Alterar/ desativar
-
-## Convidar funcionário
-
-## Aceitar convite
-
-## Setores
-
-# Clientes
-
-## Alterar/desativar
-
-## Contatos
-
-# Prioridades
-
-# Protocolos
-
-## Fila de espera
-
-## Concluídos
-
-## Repasse
-
-## Anexos
-
-## Observações
-
-## Concluir
-
-# Deslogar/Sair
+[Manual do usuário](#)

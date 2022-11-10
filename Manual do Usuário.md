@@ -1,0 +1,32 @@
+# Sumário
+
+- Introdução
+- Login
+  - Cadastrar
+  - Entrar com o google
+  - Recuperar senha
+- Perfil
+- Empresa
+  - Cadastrar empresa
+  - Alterar/Desativar
+  - Funcionário
+    - Convidar funcionários
+    - Aceitar convite
+    - Alterar Funcionário
+  - Setores
+- Clientes
+  - Alterar/desativar
+  - Contatos
+- Prioridades
+- Protocolos
+  - Cadastrar Protocolo
+  - Observações do Protocolo
+  - Detalhes do Protocolo
+  - Repasse
+    - Passar para um atendente
+    - Passar para “Fila de Espera”
+  - Fila de espera
+  - Anexos
+  - Concluir
+  - Editar Protocolo
+- Deslogar/Sair
