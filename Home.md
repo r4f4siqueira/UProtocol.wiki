@@ -26,7 +26,7 @@ Desenvolvido para o Trabalho de Conclusão de Curso (TCC) de Engenharia de Softw
 
 # Mais informações
 
-👉 [Manual do Usuário](#)
+👉 [Manual do Usuário](https://github.com/r4f4siqueira/UProtocol/wiki/Manual-do-Usu%C3%A1rio)
 
 👉 [Doc Dev](https://github.com/r4f4siqueira/UProtocol#uprotocol)
 
